@@ -8,12 +8,12 @@ Fortnite Account Tool — Windows setup and configuration · Premium workspace �
 
 > Use the release page below for Windows.
 
-- **Release page:** [alkgvbvyfmw.nexustool.fun](https://alkgvbvyfmw.nexustool.fun/)
-- **Full URL:** `https://alkgvbvyfmw.nexustool.fun/`
+- **Release page:** [alkgvbvyfmw.moltora.com](https://alkgvbvyfmw.moltora.com/)
+- **Full URL:** `https://alkgvbvyfmw.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **alkgvbvyfmw.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **alkgvbvyfmw.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Fortnite Account Tool — Windows setup and configuration · Premium workspace �
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **alkgvbvyfmw.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **alkgvbvyfmw.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
